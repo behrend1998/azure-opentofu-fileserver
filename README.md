@@ -4,7 +4,7 @@
 ![Azure](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?logo=microsoftazure&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/Automation-PowerShell-5391FE?logo=powershell&logoColor=white)
 
-> **Basis & Credits:** Basiert auf dem OpenTofu-Azure-Stack [gretel/tofuparty (Branch `azure`)](https://github.com/gretel/tofuparty/tree/azure) meines Dozenten, erweitert um ein eigenes PowerShell-Deployment-Skript (`Deploy-Tofuparty.ps1`) mit `-WhatIf`-Unterstützung, Azure-CLI-Prüfung und automatisierter Plan-/Apply-/Destroy-Steuerung.
+> **Basis & Credits:** Basiert auf dem OpenTofu-Azure-Template [gretel/tofuparty (Branch `azure`)](https://github.com/gretel/tofuparty/tree/azure), erweitert um ein eigenes PowerShell-Deployment-Skript (`Deploy-Tofuparty.ps1`) mit `-WhatIf`-Unterstützung, Azure-CLI-Prüfung und automatisierter Plan-/Apply-/Destroy-Steuerung.
 
 ### Schnellstart über PowerShell (`Deploy-Tofuparty.ps1`)
 
